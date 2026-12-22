@@ -59,7 +59,7 @@ class PaseoConfigFlow(AbstractOAuth2FlowHandler, domain=DOMAIN):
         self, user_input: dict[str, Any] | None = None
     ) -> ConfigFlowResult:
         errors: dict[str, str] = {}
-        placeholders: dict[str, str] = {}
+        placeholders = {"example_url": "https://paseo.example.com"}
         if user_input is not None:
             url = user_input[CONF_URL].strip().rstrip("/")
             try:

@@ -8,7 +8,7 @@
           "url": "Paseo URL"
         },
         "data_description": {
-          "url": "The base address of the Paseo daemon, for example https://paseo.example.com. Home Assistant adds /mcp to it."
+          "url": "The base address of the Paseo daemon, for example {example_url}. Home Assistant adds /mcp to it."
         }
       },
       "reauth_confirm": {
@@ -17,7 +17,7 @@
       }
     },
     "error": {
-      "invalid_url": "Enter an address that starts with http:// or https://.",
+      "invalid_url": "Enter a full http or https address, for example {example_url}.",
       "cannot_connect": "Cannot connect to Paseo: {error}. Make sure that the address is correct and that sign-in is on in the MCP server settings of Paseo.",
       "redirect_uri_rejected": "Paseo does not accept {error} as the sign-in return address. Paseo accepts only https addresses, or http on localhost, 127.0.0.1 or [::1]. Open Home Assistant through its https address, or turn on My Home Assistant, then try again.",
       "invalid_auth": "Paseo rejected the token: {error}",
