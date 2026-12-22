@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Paseo",
+        "description": "Enter the address of your Paseo daemon. Home Assistant then opens the Paseo sign-in page. Approve the sign-in in the Paseo app, or type an approval code from the Paseo app. Give Home Assistant the permissions workspace.read, workspace.write and workspace.manage.",
+        "data": {
+          "url": "Paseo URL"
+        },
+        "data_description": {
+          "url": "The base address of the Paseo daemon, for example {example_url}. Home Assistant adds /mcp to it."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Paseo again",
+        "description": "Paseo at {url} does not accept the token of Home Assistant. The token is revoked or not valid. Sign in again to get a new token."
+      }
+    },
+    "error": {
+      "invalid_url": "Enter a full http or https address, for example {example_url}.",
+      "cannot_connect": "Cannot connect to Paseo: {error}. Make sure that the address is correct and that sign-in is on in the MCP server settings of Paseo.",
+      "redirect_uri_rejected": "Paseo does not accept {error} as the sign-in return address. Paseo accepts only https addresses, or http on localhost, 127.0.0.1 or [::1]. Open Home Assistant through its https address, or turn on My Home Assistant, then try again.",
+      "invalid_auth": "Paseo rejected the token: {error}",
+      "list_agents_failed": "The connection test failed: {error}"
+    },
+    "abort": {
+      "already_configured": "This Paseo daemon is already configured.",
+      "reauth_successful": "You signed in to Paseo again.",
+      "cannot_connect": "Cannot connect to Paseo: {error}",
+      "invalid_auth": "Paseo rejected the new token: {error}",
+      "list_agents_failed": "The sign-in worked, but the connection test with list_agents failed: {error}. Sign in again and give Home Assistant the workspace.read permission."
+    }
+  }
+}

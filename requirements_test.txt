@@ -1,0 +1,2 @@
+mcp==2.3.0
+pytest-homeassistant[bluetooth]==2026.12.3
